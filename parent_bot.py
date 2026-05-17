@@ -11,7 +11,7 @@ from typing import Dict, List
 
 from telegram import Message
 from config import FilterRule, ChildBotConfig
-from .child_bot import ChildBot
+from child_bot import ChildBot
 
 logger = logging.getLogger(__name__)
 
