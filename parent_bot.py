@@ -26,9 +26,9 @@ class ParentBot:
 
         # Map rule name → child bot name (from FilterRule.child_bot_name)
         self._rule_to_child: Dict[str, str] = {
-            rule.name: rule.child_bot_name
+            rule.name: rule.name
             for rule in filter_rules
-            if rule.child_bot_name in self.children
+            if rule.name in self.children
         }
 
         logger.info(
