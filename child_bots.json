@@ -1,0 +1,17 @@
+[
+  {
+    "token": "8753469445:AAHMAq-ujafHZ1GyAMqjMBgDA0ZcX8DhA2o",
+    "name": "mobile",
+    "filter_names": ["mobile"]
+  },
+  {
+    "token": "8864694068:AAF1fKUDqzLOUy6L82AUgtWveddBNXHIRjg",
+    "name": "clothes",
+    "filter_names": ["clothes"]
+  },
+  {
+    "token": "7907220871:AAGMjyg6HzKtO9jdxN1fPSGMQtKRlsoPpt4",
+    "name": "media_child_bot",
+    "filter_names": ["media_dump", "urgent_alerts"]
+  }
+]

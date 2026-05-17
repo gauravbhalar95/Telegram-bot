@@ -1,0 +1,23 @@
+{
+  "earnkaro_enabled": true,
+  "earnkaro_api_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2N2U5NTg1ZTQ2YzM3MDE4NDBiOTEzN2MiLCJlYXJua2FybyI6IjQyODkyNjIiLCJpYXQiOjE3NzkwMDM2NzJ9.GQSUW0dnPMfhGEGvECe150Oq4SQe-eCVhQZzWmlh1pc",
+  "earnkaro_user_id": "4289262",
+  "earnkaro_api_url": "https://ekaro-api.affiliaters.in/api/converter/public",
+
+  "amazon_enabled": true,
+  "amazon_associate_tag": "yourstore-21",
+  "amazon_domains": ["amazon.in", "amzn.in", "amzn.to", "amazon.com"],
+
+  "flipkart_enabled": true,
+  "flipkart_affiliate_id": "YOUR_FLIPKART_AFFILIATE_ID",
+  "flipkart_tracking_id": "YOUR_TRACKING_ID",
+
+  "custom_rules": [
+    { "domain": "meesho.com",  "param": "ref",    "value": "https://earnkaro.com?r=4289262&fname=Gaurav A bhalara" },
+    { "domain": "myntra.com",  "param": "affid",  "value": "https://earnkaro.com?r=4289262&fname=Gaurav A bhalara" },
+    { "domain": "ajio.com",    "param": "aff",    "value": "https://earnkaro.com?r=4289262&fname=Gaurav A bhalara"   },
+    { "domain": "nykaa.com",   "param": "utm_source", "value": "https://earnkaro.com?r=4289262&fname=Gaurav A bhalara" }
+  ],
+
+  "message_footer": "🛍 Shop via this link to support us! Commission earned at no extra cost to you."
+}

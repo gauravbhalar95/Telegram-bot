@@ -1,0 +1,30 @@
+[
+  {
+    "name": "mobiles",
+    "keywords": ["bitcoin", "btc", "ethereum", "eth", "crypto", "defi", "nft"],
+    "message_types": ["text", "photo"],
+    "target_chats": [-1002658741451],
+    "enabled": true
+  },
+  {
+    "name": "clothes",
+    "keywords": ["hiring", "job", "vacancy", "remote", "salary", "internship"],
+    "message_types": ["text"],
+    "target_chats": [-1002635786573],
+    "enabled": true
+  },
+  {
+    "name": "media_dump",
+    "keywords": [],
+    "message_types": ["photo", "video", "document"],
+    "target_chats": [-1002550137949],
+    "enabled": true
+  },
+  {
+    "name": "urgent_alerts",
+    "keywords": ["urgent", "alert", "breaking", "emergency", "⚠️", "🚨"],
+    "message_types": ["all"],
+    "target_chats": [-1002550137949],
+    "enabled": true
+  }
+]
