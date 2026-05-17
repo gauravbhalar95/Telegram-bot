@@ -24,7 +24,7 @@ class ParentBot:
             cfg.name: ChildBot(cfg) for cfg in child_configs
         }
 
-        # Map rule name → child bot name (from FilterRule.child_bot_name)
+        # Map rule name → child bot name (from FilterRule.name)
         self._rule_to_child: Dict[str, str] = {
             rule.name: rule.name
             for rule in filter_rules
