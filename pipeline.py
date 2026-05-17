@@ -28,7 +28,7 @@ from typing import List
 from telegram import Message
 from config import Config, FilterRule
 from filter_bot import FilterBot
-from .parent_bot import ParentBot
+from parent_bot import ParentBot
 
 logger = logging.getLogger(__name__)
 
