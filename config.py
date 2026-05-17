@@ -46,6 +46,7 @@ class ChildBotConfig:
     token: str
     name: str
     filter_names: List[str]
+    target_chats: List[int] = field(default_factory=list)
 
 
 @dataclass
