@@ -1,13 +1,16 @@
 """
-Telegram Filter Bot System - Main Entry Point
-=============================================
-Run this file to start the entire bot ecosystem.
+main.py — Entry Point
+=====================
+The ONLY file you run:  python main.py
 """
 
 import asyncio
 import logging
-from filter_bot import FilterBot
+from dotenv import load_dotenv
 from config import Config
+from pipeline import Pipeline
+
+load_dotenv()
 
 logging.basicConfig(
     level=logging.INFO,
@@ -18,9 +21,9 @@ logger = logging.getLogger(__name__)
 
 async def main():
     config = Config.from_env()
-    bot = FilterBot(config)
-    logger.info("Starting Telegram Filter Bot System...")
-    await bot.start()
+    pipeline = Pipeline(config)
+    logger.info("🚀 Starting Extrape → Filter → Parent → Child pipeline...")
+    await pipeline.start()
 
 
 if __name__ == "__main__":
