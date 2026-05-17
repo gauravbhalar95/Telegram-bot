@@ -48,7 +48,7 @@ class FilterBot:
         self.dispatch_callback = dispatch_callback
 
         self.affiliate = (
-            AffiliateRewriter(config.affiliate) if config.affiliate else None
+            AffiliateRewriter(config.affiliate.config) if config.affiliate.config else None
         )
 
         self.app: Application = (
