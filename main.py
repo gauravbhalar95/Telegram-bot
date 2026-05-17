@@ -8,7 +8,7 @@ import asyncio
 import logging
 from dotenv import load_dotenv
 from config import Config
-from pipeline import Pipeline
+from .pipeline import Pipeline
 
 load_dotenv()
 
